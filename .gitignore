@@ -1,0 +1,68 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Personal folders/files intentionally excluded from this repository
+/projects/
+projects/
+offer.docx
+
+# IDEs and editors
+.idea/
+.vscode/
+*.iml
+
+# Python packaging / build
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Test, coverage and type-checker caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+
+# Secrets and local environment configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local datasets and generated model artifacts (uncomment if needed)
+# data/raw/
+# data/processed/
+# *.csv
+# *.parquet
+# *.joblib
+# *.pkl
+# *.h5
+# *.pt
+# *.pth
+# *.onnx
